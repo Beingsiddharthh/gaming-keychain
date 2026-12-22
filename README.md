@@ -16,8 +16,8 @@ A compact, handheld gaming keychain built around the **Seeed Studio XIAO ESP32-S
 
 | Component | Current plan | Status |
 |---|---|---|
-| Microcontroller | Seeed Studio XIAO ESP32-S3 | Selected |
-| Display | 1.4-inch display | Selected; exact driver/interface to document |
+| Microcontroller | Seeed Studio XIAO ESP32-S3 Plus | Selected |
+| Display | 1.4-inch TFT display | Selected; exact controller/interface to document |
 | Motion sensor | MPU-series IMU | To confirm exact model |
 | Battery | 1000mAh rechargeable battery | Planned |
 
@@ -36,7 +36,7 @@ gaming-keychain/
 
 - [ ] Confirm the exact 1.4-inch TFT display controller, interface and wiring.
 - [ ] Confirm the exact MPU sensor model and I2C address.
-- [ ] Document the XIAO ESP32-S3 pin mapping.
+- [ ] Document the XIAO ESP32-S3 Plus pin mapping.
 - [ ] Initialize the firmware project and build configuration.
 - [ ] Test display output and button input independently.
 - [ ] Validate accelerometer and gyroscope readings.
