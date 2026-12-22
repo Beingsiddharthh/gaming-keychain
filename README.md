@@ -1,13 +1,13 @@
 # Gaming Keychain
 
-A compact, handheld gaming keychain built around the **Seeed Studio XIAO ESP32-S3**.
+A compact, handheld gaming keychain built around the **Seeed Studio XIAO ESP32-S3 Plus**.
 
 > Project status: Early development. Hardware selection and firmware are being validated.
 
 ## Project goals
 
 - Build a small portable gaming device.
-- Display a simple user interface on a 1.14-inch display.
+- Display a simple user interface on a 1.4-inch TFT display.
 - Read motion input from an MPU-series motion sensor.
 - Run from a rechargeable 1000mAh battery.
 - Keep the firmware modular and easy to test and extend.
@@ -17,7 +17,7 @@ A compact, handheld gaming keychain built around the **Seeed Studio XIAO ESP32-S
 | Component | Current plan | Status |
 |---|---|---|
 | Microcontroller | Seeed Studio XIAO ESP32-S3 | Selected |
-| Display | 1.14-inch display | Selected; exact driver/interface to document |
+| Display | 1.4-inch display | Selected; exact driver/interface to document |
 | Motion sensor | MPU-series IMU | To confirm exact model |
 | Battery | 1000mAh rechargeable battery | Planned |
 
@@ -34,7 +34,7 @@ gaming-keychain/
 
 ## Development roadmap
 
-- [ ] Confirm exact display controller and wiring.
+- [ ] Confirm the exact 1.4-inch TFT display controller, interface and wiring.
 - [ ] Confirm the exact MPU sensor model and I2C address.
 - [ ] Document the XIAO ESP32-S3 pin mapping.
 - [ ] Initialize the firmware project and build configuration.
